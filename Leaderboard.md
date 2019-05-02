@@ -41,7 +41,7 @@ An aircraft is initialized to a fixed heading, altitude, speed and pitch. The ag
 
 Same configuration as scenario one.
 
-During Testing Change the heading to be different from the one used in the scenario or configuration file set up during testing to see if the agent could follow a different heading from that with which it was trained.
+During Testing Change the heading to be different from the one used in the scenario or configuration file set up during to see if the agent could  follow a different fixed heading from that with which it was trained.
 
 #####  HeadingHold Leaderboard
 
