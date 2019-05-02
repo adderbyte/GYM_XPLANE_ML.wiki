@@ -8,7 +8,7 @@ Feel free to  summarize any important  findings, issues or tips about  [GYM_XPLA
  Check the following pages to get started:
 
 * [Documentation](https://github.com/openai/gym/wiki/Learning-resources)
-* [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard)
+* [Leaderboard](https://github.com/adderbyte/GYM_XPLANE_ML/wiki/Leaderboard)
 * [FAQ](https://github.com/openai/gym/wiki/FAQ)
 
 The  [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard) page shows various proposed algorithm and their performance on a task or set of tasks. The task would be categorised into :
