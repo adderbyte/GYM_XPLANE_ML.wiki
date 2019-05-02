@@ -15,7 +15,7 @@ This is intended as a community driven effort to help each other in the learning
 #####  HeadingHold
 
 * * ####  Scenario One
-* [XPlane Scenarion File](https://github.com/adderbyte/GYM_XPLANE_ML/blob/master/gym_xplane_final_version/keepHeading.sit)
+* [XPlane Scenario File](https://github.com/adderbyte/GYM_XPLANE_ML/blob/master/gym_xplane_final_version/keepHeading.sit)
 
 
 <img align="right" width="200" src="https://github.com/adderbyte/GYM_XPLANE_ML/blob/master/gym_xplane_final_version/axes.png">
