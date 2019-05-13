@@ -19,5 +19,5 @@ The  [Leaderboard](https://github.com/openai/gym/wiki/Leaderboard) page shows va
    5. `takeoff` 
    6. `Landing`
 
-Only the `Keep Heading` scenario is available now. Feel free to add or propose your own tasks too.
+Only the `Keep Heading` scenario is available now. Feel free to add or propose your own tasks too.  To add other scenarios, you only need to make the right configuration scenario called `situation` in Xplane. Then change the `KeepHeadingFile` to the new situation file.
 Enjoy !
